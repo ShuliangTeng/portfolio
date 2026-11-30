@@ -3,7 +3,7 @@
 **Fintech student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="1024" height="1536" alt="ChatGPT 图像 2026年11月30日 13_17_48" src="https://github.com/user-attachments/assets/82d64a71-ea74-494d-90e9-61bf1a846eca" />
 
 ## About me
 
