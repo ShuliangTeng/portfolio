@@ -1,13 +1,33 @@
-# Predicting Which Customers Will Leave
+# Hi, I'm Shuliang Teng 👋
 
-**The business question:** Which SignalBay Wireless customers are likely to cancel?
+**Fintech student · Future data analyst**
 
-**The data:** 2,400 practice customers with their contract, monthly charge and support calls.
+<!-- Mission 3: put your photo on the line below. -->
+<img width="1024" height="1536" alt="ChatGPT 图像 2026年11月30日 13_17_48" src="https://github.com/user-attachments/assets/82d64a71-ea74-494d-90e9-61bf1a846eca" />
 
-**What I did:** I trained a decision tree in Python to sort customers into "stay" and "leave".
+## About me
 
-**What I found:** Customers on month-to-month contracts who call support often are the most likely to leave.
+<!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
+(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
 
-**Why it matters:** The company can call these customers first and fix their problems before they cancel.
+## My skills
 
-**Tools:** Python, pandas, scikit-learn
+<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
+
+| Skill | My level (1–5) |
+| --- | --- |
+| Excel | 3 |
+| Python | 1 |
+| Data visualization | 2 |
+| Machine learning | 1 |
+| Presenting to a team | 3 |
+
+## My projects
+
+<!-- Mission 2: this link works once you create projects/project-1.md -->
+- [My first project](projects/project-1.md)
+- [My second project](projects/project-2.md)
+
+## Contact
+
+- LinkedIn: (paste your LinkedIn link here, or delete this line)
