@@ -4,8 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Shuliang Teng’s portfolio, featuring data analysis for the Deloitte Case Challenge and the BlueHen CarPool web application.">
+  <meta name="description" content="Shuliang Teng’s data analytics portfolio, featuring customer churn predictions using a decision tree and a random forest.">
   <title>Shuliang Teng | Data Analytics Portfolio</title>
+
   <style>
     :root {
       --page: #f8f9f6;
@@ -21,23 +22,28 @@
 
     * { box-sizing: border-box; }
     html { scroll-padding-top: 1.5rem; }
+
     body {
       margin: 0;
       background: var(--page);
       color: var(--text);
       font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
     }
+
     h1, h2, h3, p, ul { margin: 0; }
     h1, h2, h3 { color: var(--ink); line-height: 1.2; }
     a { color: inherit; }
+
     a:focus-visible {
       outline: 3px solid var(--accent);
       outline-offset: 5px;
     }
+
     .wrap {
       width: min(68rem, 90%);
       margin-inline: auto;
     }
+
     .skip {
       position: absolute;
       top: 1rem;
@@ -47,6 +53,7 @@
       background: white;
       transform: translateY(-200%);
     }
+
     .skip:focus { transform: none; }
 
     /* Header */
@@ -54,6 +61,7 @@
       background: var(--ink);
       color: white;
     }
+
     .hero-inner {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(12rem, 17rem);
@@ -61,39 +69,46 @@
       gap: clamp(2rem, 6vw, 6rem);
       padding-block: clamp(2.5rem, 6vw, 5rem);
     }
+
     .eyebrow, .project-label, .skill-group h3 {
       font-size: .76rem;
       font-weight: 700;
       letter-spacing: .11em;
       text-transform: uppercase;
     }
+
     .eyebrow {
       display: flex;
       align-items: center;
       gap: .8rem;
       color: var(--mint);
     }
+
     .eyebrow::before {
       content: "";
       width: 2.5rem;
       height: 2px;
       background: currentColor;
     }
+
     h1, h2 {
       font-family: var(--display);
       font-weight: 400;
       letter-spacing: -.045em;
     }
+
     h1 {
       margin-block: .8rem;
       color: white;
       font-size: clamp(3rem, 7vw, 6rem);
       line-height: 1.06;
     }
+
     .headline {
       color: #dce9ec;
       font-size: clamp(1rem, 1.8vw, 1.35rem);
     }
+
     .actions {
       display: flex;
       flex-wrap: wrap;
@@ -101,6 +116,7 @@
       gap: 1.5rem;
       margin-top: 2rem;
     }
+
     .actions a, .linkedin {
       display: inline-flex;
       align-items: center;
@@ -109,6 +125,7 @@
       font-weight: 650;
       text-underline-offset: .3em;
     }
+
     .primary {
       padding: .65rem 1.15rem;
       border-radius: .5rem;
@@ -116,8 +133,10 @@
       color: var(--ink);
       text-decoration: none;
     }
+
     .primary:hover { background: #d0f5e9; }
     .hero a:focus-visible { outline-color: white; }
+
     .portrait {
       display: block;
       width: 100%;
@@ -137,18 +156,22 @@
       padding-block: clamp(2.25rem, 5vw, 4rem);
       border-bottom: 1px solid var(--line);
     }
+
     h2 { font-size: clamp(1.9rem, 3vw, 2.5rem); }
     h3 { font-size: 1.16rem; font-weight: 650; }
+
     .intro {
       max-width: 60ch;
       color: var(--ink);
       font-size: clamp(1.1rem, 1.8vw, 1.32rem);
     }
+
     .entry + .entry {
       margin-top: 1.75rem;
       padding-top: 1.75rem;
       border-top: 1px solid var(--line);
     }
+
     .entry-head {
       display: flex;
       flex-wrap: wrap;
@@ -156,6 +179,7 @@
       justify-content: space-between;
       gap: .35rem 1rem;
     }
+
     .date, .meta { color: var(--muted); }
     .date { font-size: .9rem; }
     .meta { margin-top: .35rem; }
@@ -169,6 +193,7 @@
     /* Skill tags */
     .skill-group + .skill-group { margin-top: 1.4rem; }
     .skill-group h3 { color: var(--muted); }
+
     .tags {
       display: flex;
       flex-wrap: wrap;
@@ -177,6 +202,7 @@
       padding: 0;
       list-style: none;
     }
+
     .tags li {
       max-width: 100%;
       padding: .35rem .8rem;
@@ -186,6 +212,7 @@
       color: var(--ink);
       font-size: .92rem;
     }
+
     .analytics li {
       border-color: #bfdcd1;
       background: var(--soft);
@@ -199,6 +226,7 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1rem;
     }
+
     .card {
       display: block;
       padding: clamp(1.25rem, 2.5vw, 1.8rem);
@@ -207,10 +235,12 @@
       background: white;
       text-decoration: none;
     }
+
     .card:hover, .card:focus-visible {
       border-color: var(--accent);
       box-shadow: 0 .5rem 1.5rem rgb(21 47 59 / 8%);
     }
+
     .project-label {
       display: flex;
       align-items: center;
@@ -218,6 +248,7 @@
       gap: .5rem;
       color: var(--accent);
     }
+
     .arrow {
       display: grid;
       place-items: center;
@@ -228,6 +259,7 @@
       background: var(--soft);
       font-size: 1.1rem;
     }
+
     .card h3 { margin: 1.15rem 0 .55rem; }
     .card p { font-size: .96rem; }
     .contact { align-items: center; border: 0; }
@@ -242,6 +274,7 @@
     @media (max-width: 40rem) {
       .hero-inner, .cards { grid-template-columns: 1fr; }
       .hero-inner { gap: 1.75rem; }
+
       .portrait {
         grid-row: 1;
         width: 8rem;
@@ -249,6 +282,7 @@
         border-radius: 50%;
         box-shadow: .25rem .25rem 0 #38756f;
       }
+
       h1 { font-size: clamp(2.4rem, 10vw, 3.8rem); }
       .headline { font-size: clamp(.875rem, 3.8vw, 1.1rem); }
       .actions { margin-top: 1.4rem; }
@@ -256,6 +290,7 @@
     }
   </style>
 </head>
+
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
@@ -265,6 +300,7 @@
         <p class="eyebrow">University of Delaware</p>
         <h1>Shuliang Teng</h1>
         <p class="headline">FinTech student · Aspiring data analyst</p>
+
         <nav class="actions" aria-label="Page shortcuts">
           <a class="primary" href="#projects">
             View my projects <span aria-hidden="true">↓</span>
@@ -272,6 +308,7 @@
           <a href="#contact">Contact</a>
         </nav>
       </div>
+
       <img
         class="portrait"
         src="https://github.com/user-attachments/assets/82d64a71-ea74-494d-90e9-61bf1a846eca"
@@ -355,6 +392,7 @@
             <li>Microsoft Excel</li>
           </ul>
         </div>
+
         <div class="skill-group">
           <h3>Web development</h3>
           <ul class="tags" role="list">
@@ -364,6 +402,7 @@
             <li>Vercel</li>
           </ul>
         </div>
+
         <div class="skill-group">
           <h3>Other tools</h3>
           <ul class="tags" role="list">
@@ -373,6 +412,7 @@
             <li>2020 Design</li>
           </ul>
         </div>
+
         <div class="skill-group">
           <h3>Languages</h3>
           <ul class="tags" role="list">
@@ -384,7 +424,6 @@
       </div>
     </section>
 
-    <!-- Project numbers follow the order in the résumé. -->
     <section id="projects" class="row" aria-labelledby="projects-title">
       <h2 id="projects-title">My projects</h2>
       <div class="cards">
@@ -392,15 +431,16 @@
           <span class="project-label">
             My first project <span class="arrow" aria-hidden="true">→</span>
           </span>
-          <h3>Deloitte Case Challenge</h3>
-          <p>Evaluated pilot engagement and retention to recommend employer partnerships.</p>
+          <h3>Predicting Which Customers Will Leave</h3>
+          <p>Trained a decision tree in Python to predict cancellations using practice data for 2,400 SignalBay Wireless customers.</p>
         </a>
+
         <a class="card" href="projects/project-2.html">
           <span class="project-label">
             My second project <span class="arrow" aria-hidden="true">→</span>
           </span>
-          <h3>BlueHen CarPool</h3>
-          <p>Built a student carpool app with Next.js and Supabase for posting and managing rides.</p>
+          <h3>Can a Team of Trees Beat One Tree?</h3>
+          <p>Compared a random forest with a single decision tree to see which predicted customer churn more accurately.</p>
         </a>
       </div>
     </section>
